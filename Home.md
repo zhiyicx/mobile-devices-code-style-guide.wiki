@@ -6,7 +6,7 @@ Welcome to the objective-c-code-style-guide wiki!
 
 使用安装过`ZYCX`代码片段的 Xcode 打开工程,在合适的位置键入 `zycx`关键字,根据搜索选择合适的代码片段即可.
 
-![](./.github/keyword.png)
+![](../.github/keyword.png)
 
 ## 代码片段内容
 
