@@ -6,37 +6,37 @@ Welcome to the objective-c-code-style-guide wiki!
 
 使用安装过`ZYCX`代码片段的 Xcode 打开工程,在合适的位置键入 `zycx`关键字,根据搜索选择合适的代码片段即可.
 
-![](./.github/wiki/keyword.png)
+![](./.github/keyword.png)
 
 ## 代码片段内容
 
 ### 属性
 
-![](./.github/wiki/property.png)
+![](./.github/property.png)
 
 ### 代码组
 
-![](./.github/wiki/codegroup.png)
+![](./.github/codegroup.png)
 
 ### 子分组
 
-![](./.github/wiki/codesubgroup.png)
+![](./.github/codesubgroup.png)
 
 ### 长期注释
 
-![](./.github/wiki/longcomments.png)
+![](./.github/longcomments.png)
 
 ### ZY日志输出
 
-![](./.github/wiki/coustomlog.png)
+![](./.github/coustomlog.png)
 
 ### 头文件载入风格
 
-![](./.github/wiki/headerstyle.png)
+![](./.github/headerstyle.png)
 
 ### ZYSwitch
 
-![](./.github/wiki/zyswitch.png)
+![](./.github/zyswitch.png)
 
 ## 代码片段安装方法:
 
