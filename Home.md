@@ -2,6 +2,29 @@ Welcome to the objective-c-code-style-guide wiki!
 
 # 代码片段
 
+## 代码片段安装方法:
+
+### 下载
+
+打开 https://github.com/zhiyicx/objective-c-code-style-guide 页面.
+
+克隆该仓库.
+
+打开克隆后的 CodeSnippets 文件夹.
+
+### 打开本地的 代码片段文件夹
+
+命令行键入
+
+```shell
+$cd ~/Library/Developer/Xcode/UserData/
+$open CodeSnippets
+```
+
+### 安装
+
+将下载的文件添加到本地的 CodeSnippets 文件夹.重启 Xcode.
+
 ## 代码片段的使用方法
 
 使用安装过`ZYCX`代码片段的 Xcode 打开工程,在合适的位置键入 `zycx`关键字,根据搜索选择合适的代码片段即可.
@@ -37,16 +60,3 @@ Welcome to the objective-c-code-style-guide wiki!
 ### ZYSwitch
 
 ![](raw/master/.github/zyswitch.png)
-
-## 代码片段安装方法:
-
-
-打开 https://github.com/zhiyicx/objective-c-code-style-guide 页面.
-
-克隆该仓库,打开克隆后的 CodeSnippets 文件夹.
-
-```shell
-$cd ~/Library/Developer/Xcode/UserData/
-$open CodeSnippets
-```
-将下载的文件添加到 本地的 CodeSnippets 文件夹.重启 Xcode.
